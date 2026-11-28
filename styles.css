@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  background-color: lightgray;
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+}
+
+html {
+  font-size: 20px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background-color: transparent;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  align-items: stretch;
+  background-color: whitesmoke;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.5rem 1.5rem;
+  font-size: 1.3rem;
+}
+
+.header-side {
+  min-height: 1.5rem;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.question {
+  background-color: lightblue;
+  font-size: 1.8rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  min-height: 5rem;
+  border-radius: 1rem;
+  box-shadow: 0 2px 5px lightgray;
+  text-align: center;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+}
+
+.answer {
+  background-color: transparent;
+  border-radius: 0.5rem;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  font-size: 1.5rem;
+  word-break: break-word;
+  text-align: center;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.answer-active {
+  border: 2px solid lightblue;
+}
+
+.answer-active:hover {
+  border: 2px solid yellowgreen;
+}
+
+.answer-idle {
+  border: 2px solid lightgray;
+  cursor: default;
+}
+
+.answer-correct {
+  border: 2px solid green;
+  color: green;
+  cursor: default;
+}
+
+.answer-wrong {
+  border: 2px solid red;
+  color: red;
+  cursor: default;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem 0.5rem 0.5rem;
+}
+
+.control {
+  font-size: 1.5rem;
+  width: 10rem;
+  padding: 0.5rem;
+  max-width: 45vw;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.control:disabled {
+  cursor: default;
+}
+
+.empty {
+  padding: 1rem;
+  text-align: center;
+}
+
+@media only screen and (min-width: 1100px) {
+  .page {
+    padding: 2rem 5rem;
+  }
+
+  .content {
+    min-height: auto;
+  }
+}
+
+@media only screen and (min-width: 1500px) {
+  .page {
+    padding: 2rem 15rem;
+  }
+}
+
+@media only screen and (max-width: 650px) {
+  body {
+    background-color: whitesmoke;
+  }
+
+  .header {
+    font-size: 1rem;
+  }
+
+  .footer {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .control {
+    width: 80vw;
+    max-width: 80vw;
+    margin-bottom: 1rem;
+  }
+}
